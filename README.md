@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="Paper Compass. Find the research ideas few papers have tried.">
+
 # paper-compass
 
 Research Paper Discovery and Exploration System (DBMS course CD252IA, RV College of Engineering).
