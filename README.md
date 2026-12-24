@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="Paper Compass. Find the research ideas few papers have tried.">
+
 <div align="center">
 
 # 🧭 Paper Compass
