@@ -32,7 +32,7 @@ Paper Compass retrieves papers for a research idea, maps how the surrounding wor
 
 </div>
 
-![Paper Compass candidate opportunities](docs/screenshots/02-candidates-detail-panel.png)
+![Paper Compass demo](docs/screenshots/demo.gif)
 
 ---
 
